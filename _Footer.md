@@ -4,9 +4,9 @@
 Este documento está enfocado para explicar el proyecto **TizónTools** en el cual explicaremos con grandes detalles los principales detalles de la práctica en la cual implementamos el popular juego de cartas del "UNO" en la que desde terminal, al lanzar el ejecutable se creará una pantalla nueva.
 
 **Miembros del equipo**
-- Pablo García Pérez alu0101496139 
-- Steven Rodriguez 
-- María 
+- Pablo García Pérez alu0101496139@ull.edu.es 
+- Steven Rodríguez Morales alu0101477381@ull.edu.es
+- María Díaz Ferrándiz alu0101475899@ull.edu.es
 
 En esta se mostrarán dos jugadores en la cual cada uno de ellos tendrá una mano de cartas diferentes de forma aleatoria. A partir de este momento cada jugador tendrá un turno en el que podrá jugar una carta o robar en caso de no tener ninguna posible jugada.
 
@@ -15,6 +15,8 @@ Entre los posibles movimientos que podrá hacer son:
 - Tirar una carta con el mismo número que la que está presente en el tablero
 - Tirar una carta con habilidad especial
 - Coger carta (si no se tiene ninguna de las anteriores) y pasar turno
+
+El juego se considerará cuando uno de los jugadores le quede una carta y seleccione el botón "UNO" y posteriormente la juegue para quedarse sin cartas. Ganando de esta forma la partida
 ---
 ## Secciones Principales
 ### 1. Cambios solicitados en la implementación del código:
