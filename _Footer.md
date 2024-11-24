@@ -6,7 +6,7 @@ Este documento está enfocado para explicar el proyecto **TizónTools** en el cu
 **Miembros del equipo**
 - Pablo García Pérez alu0101496139@ull.edu.es 
 - Steven Rodríguez Morales alu0101477381@ull.edu.es
-- María Díaz Ferrándiz alu0101475899@ull.edu.es
+- María Ferrándiz Díaz alu0101475899@ull.edu.es
 
 En esta se mostrarán dos jugadores en la cual cada uno de ellos tendrá una mano de cartas diferentes de forma aleatoria. A partir de este momento cada jugador tendrá un turno en el que podrá jugar una carta o robar en caso de no tener ninguna posible jugada.
 
