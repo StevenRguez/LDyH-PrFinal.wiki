@@ -22,3 +22,11 @@ El juego se considerará cuando uno de los jugadores le quede una carta y selecc
 ### 1. Cambios solicitados en la implementación del código:
 - Implementación de contador de movimientos
 - Implementación de tiempo de partida
+
+### 2. Compilación del código
+Para poder compilar el código se tienen dos formas principales. En caso de querer ejecutarlo directamente desde un IDE se puede hacer dándole al botón de play desde el main. En caso de querer hacerlo desde comando se tiene que ejecutar unos comandos en específico
+
+
+
+#### Implementación de contador de movimientos
+
