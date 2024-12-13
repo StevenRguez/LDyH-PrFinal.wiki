@@ -32,4 +32,5 @@ Para esta implementación creamos una clase nueva "GameUI" en la cual creamos a 
 
 ![image](https://github.com/user-attachments/assets/b4523605-cb2b-411c-8590-26f5646e7a9f)
   
-
+_____
+En esta se puede ver como se va mostrando los movimientos de cada jugador de forma independiente además del tiempo que tomó terminar la partida
