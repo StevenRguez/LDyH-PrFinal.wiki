@@ -24,9 +24,12 @@ El juego se considerará cuando uno de los jugadores le quede una carta y selecc
 - Implementación de tiempo de partida
 
 ### 2. Compilación del código
-Para poder compilar el código se tienen dos formas principales. En caso de querer ejecutarlo directamente desde un IDE se puede hacer dándole al botón de play desde el main. En caso de querer hacerlo desde comando se tiene que ejecutar unos comandos en específico
+Para poder compilar el código se tienen dos formas principales. En caso de querer ejecutarlo directamente desde un IDE se puede hacer dándole al botón de play desde el main. En caso de querer hacerlo desde comando se tiene que ejecutar unos comandos en específico el cual es el siguiente:
+java -cp .\target\LABgrupal-1.0-SNAPSHOT.jar .\src\main\java\UnoApp.java
 
+### Implementación de contador de movimientos y tiempo
+Para esta implementación creamos una clase nueva "GameUI" en la cual creamos a parte una ventana nueva en la cual vamos mostrando en tiempo real los movimientos realizados por cada uno de los jugadores por separado. Además cuando termine el juego, se mostrará el tiempo final que se ha tomado durante la partida. Aquí se puede ver un ejemplo de como se vería
 
-
-#### Implementación de contador de movimientos
+![image](https://github.com/user-attachments/assets/b4523605-cb2b-411c-8590-26f5646e7a9f)
+  
 
