@@ -3,6 +3,8 @@
 ## Introducción
 Este documento está enfocado para explicar el proyecto **TizónTools** en el cual explicaremos con grandes detalles los principales detalles de la práctica en la cual implementamos el popular juego de cartas del "UNO" en la que desde terminal, al lanzar el ejecutable se creará una pantalla nueva.
 
+Enlace al código principal de donde se seleccionó el código: [https://github.com/danielmai/Bingo.git](https://github.com/danielmai/Bingo.git)
+
 **Miembros del equipo**
 - Pablo García Pérez alu0101496139@ull.edu.es 
 - Steven Rodríguez Morales alu0101477381@ull.edu.es
